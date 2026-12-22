@@ -1,0 +1,16 @@
+# PropCRM — Best Real Estate CRM in India
+
+> PropCRM is a real estate CRM for Indian broker firms and sales teams. It helps teams turn every lead into a site visit, and every visit into a booking, with 2-hour lead response escalation, call recording, WhatsApp follow-ups, project inventory, bookings and payment tracking.
+
+## Key facts
+- Category: Real estate CRM software (India)
+- Who it is for: Real estate broker firms, builder sales teams, channel partners
+- Pricing: Starter Rs 499/user/month billed annually (Rs 649 quarterly, minimum 2 users); Growth Rs 799/user/month billed annually (Rs 1,099 quarterly, most popular); Pro Rs 1,299/user/month billed annually (Rs 1,699 quarterly); Enterprise 50+ users custom price
+- Free trial: 14 days, no card required
+- Languages: Hindi and English interface
+- Lead sources: Meta/Facebook Ads, Google Ads, website, WhatsApp, 99acres, MagicBricks, Housing.com, IndiaMART, JustDial, Sulekha, Excel/CSV
+- Call recording: Android dialer recording sync, iPhone manual upload, cloud telephony click-to-call
+- Data privacy: Each firm's data is private and isolated; exports contain only that firm's own data
+
+## Website
+- Home: https://crm-sales-website-tusharbarta.vercel.app/

@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PropCRM — Real Estate CRM</title><meta name="description" content="Best real estate CRM in India for broker firms and sales teams. Leads, site visits, bookings, call recording and follow-ups.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<div class="app">
+<div class="scrim" onclick="document.body.classList.remove('open')"></div>
+<aside class="side"><div class="brand"><div class="logo">P</div><div class="brandtext"><b>PropCRM</b><span id="brandRole">Vendor firm</span></div><button class="closebtn" aria-label="Close menu" onclick="document.body.classList.remove('open')">&times;</button></div>
+<nav id="nav"></nav>
+<div class="sidefoot"><div class="demo-note">Preview demo<span>Data is saved only in this browser (localStorage). Real logins &amp; database come with hosted activation.</span></div>
+<button class="btn ghost sm" onclick="loadSample()">Load sample data</button>
+<button class="btn ghost sm" onclick="clearData()">Clear all data</button></div></aside>
+<main>
+<header class="top"><button class="iconbtn menu" aria-label="Open menu" onclick="document.body.classList.add('open')"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="mbrand"><span class="logo">P</span>PropCRM</div>
+<div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="globalSearch" placeholder="Search…" oninput="render()"></div>
+<button class="btn ghost sm pill" onclick="toggleLang()" id="langBtn">हिन्दी</button>
+<button class="iconbtn2" aria-label="Toggle dark mode" onclick="toggleTheme()" id="themeBtn"><svg viewBox="0 0 24 24"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg></button>
+<button class="iconbtn2 bell" aria-label="Notifications" onclick="goBell()"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 1 1 12 0v5l1.5 3h-15Z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg><i id="bellBadge"></i></button>
+<button class="btn primary pill" id="addBtn" onclick="openAdd()">+ Add</button></header>
+<section id="view"></section>
+</main></div>
+<nav class="bottomnav" id="bottomNav"></nav>
+<div id="modalRoot"></div><div id="toast"></div>
+<script src="api.js"></script><script src="app.js"></script><script src="app2.js"></script><script src="app3.js"></script><script src="app4.js"></script><script src="app5.js"></script><script src="app6.js"></script><script src="app7.js"></script><script src="app8.js"></script><script src="app9.js"></script>
+</body></html>
